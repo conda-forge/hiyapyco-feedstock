@@ -1,6 +1,6 @@
 context:
   name: hiyapyco
-  version: 0.7.0
+  version: "0.8.0"
   python_min: "3.9"
 
 package:
@@ -8,8 +8,8 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/HiYaPyCo-${{ version }}.tar.gz
-  sha256: 83387c217e109956af61a23884cf8cc9ba5f19241b3ac68141e3ad1153fc4597
+  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
+  sha256: b357ee78680386a251e4317e5ca3a8976a9ca26f400944da4b90fdd7b4635bf2
 
 build:
   noarch: python
